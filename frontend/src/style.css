@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px Arial, sans-serif; color: #172945; background: #f2f6fa; }
+main { max-width: 1140px; margin: auto; padding: 7vh 4%; }
+b { color: #087763; font-size: 13px; letter-spacing: 2px; }
+h1 { margin: 10px 0 32px; font-size: clamp(26px, 4vw, 38px); }
+.layout { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; align-items: start; }
+section { padding: 26px; background: white; border: 1px solid #dae3ed; border-radius: 16px; overflow: auto; }
+h2 { font-size: 21px; margin: 0 0 24px; }
+label, th { font-size: 14px; font-weight: bold; color: #465974; }
+input, button { display: block; font: inherit; width: 100%; padding: 13px; border-radius: 8px; }
+input { margin: 8px 0 20px; border: 1px solid #c8d4df; font-weight: normal; }
+button { background: #087463; color: white; border: none; cursor: pointer; font-weight: bold; }
+button:hover { background: #06594c; }
+[role=status]:not(:empty) { margin-top: 16px; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { background: #f2f6fa; }
+th, td { padding: 16px 10px; border-bottom: 1px solid #e7edf3; }
+td { overflow-wrap: anywhere; }
+tr > :last-child { text-align: right; white-space: nowrap; }
+span, small { background: #e0f6ef; color: #086151; font-size: 14px; border-radius: 12px; padding: 4px 9px; }
+@media (max-width: 800px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  section { padding: 16px; }
+  th, td { padding: 12px 4px; font-size: 13px; }
+}

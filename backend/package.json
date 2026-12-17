@@ -1,0 +1,1 @@
+{"name":"product-api","private":true,"scripts":{"start":"node server.js"},"dependencies":{"express":"^5.1.0","mongoose":"^8.19.0","dotenv":"^16.6.1"}}
